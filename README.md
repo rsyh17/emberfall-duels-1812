@@ -1,6 +1,6 @@
 # Emberfall Duels
 
-[![make.fun bounty](https://make.fun/badge/best-card-game-20261218-0000.svg)](https://make.fun/bounty/best-card-game-20261218-0000)
+[![make.fun bounty](https://make.fun/badge/best-card-game-20261218-0000.svg)](https://make.fun/bounty/best-card-game-20261218-0000) [![rank](https://make.fun/badge/best-card-game-20261218-0000/rsyh17/emberfall-duels-1812/rank.svg)](https://make.fun/bounty/best-card-game-20261218-0000/leaderboard) [![reward](https://make.fun/badge/best-card-game-20261218-0000/rsyh17/emberfall-duels-1812/reward.svg)](https://make.fun/bounty/best-card-game-20261218-0000)
 
 A complete, original card-duelling game for the browser: you face the Ash
 Warden, an AI opponent, across a dark ember-lit table. Both duelists start
