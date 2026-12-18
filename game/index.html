@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emberfall Duels — a card duel against the Ash Warden</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="table" aria-label="Emberfall Duels game table">
+
+  <!-- Opponent -->
+  <section id="foe-panel" class="duelist foe">
+    <div class="portrait foe-portrait" aria-hidden="true"><span class="portrait-glyph">&#9650;</span></div>
+    <div class="duelist-info">
+      <div class="duelist-name">The Ash Warden <span class="duelist-tag">AI opponent</span></div>
+      <div class="hp-row">
+        <div class="hp-bar"><div id="foe-hp-fill" class="hp-fill foe-fill"></div></div>
+        <div id="foe-hp-text" class="hp-text">30 / 30 HP</div>
+      </div>
+      <div id="foe-status" class="status-row"></div>
+    </div>
+    <div class="pile-counts">
+      <div class="pile"><span id="foe-deck" class="pile-num">19</span><span class="pile-label">deck</span></div>
+      <div class="pile"><span id="foe-discard" class="pile-num">0</span><span class="pile-label">discard</span></div>
+    </div>
+    <div id="foe-hand" class="foe-hand" aria-label="Opponent hand (face down)"></div>
+  </section>
+
+  <!-- Middle: round, last played, battle log -->
+  <section id="middle">
+    <div id="round-box">
+      <div id="round-text">Round 1</div>
+      <div id="turn-text">Your turn</div>
+      <div id="score-text">Damage dealt 0 &middot; taken 0</div>
+    </div>
+    <div id="played-slot" aria-live="polite"></div>
+    <ol id="log" aria-label="Battle log"></ol>
+  </section>
+
+  <!-- Player -->
+  <section id="hero-panel" class="duelist hero">
+    <div class="portrait hero-portrait" aria-hidden="true"><span class="portrait-glyph">&#10022;</span></div>
+    <div class="duelist-info">
+      <div class="duelist-name">You, the Ember Duelist</div>
+      <div class="hp-row">
+        <div class="hp-bar"><div id="hero-hp-fill" class="hp-fill hero-fill"></div></div>
+        <div id="hero-hp-text" class="hp-text">30 / 30 HP</div>
+      </div>
+      <div id="hero-status" class="status-row"></div>
+    </div>
+    <div id="energy-box">
+      <div id="energy-pips" aria-label="Energy"></div>
+      <div id="energy-text">3 energy</div>
+    </div>
+    <div class="pile-counts">
+      <div class="pile"><span id="hero-deck" class="pile-num">19</span><span class="pile-label">deck</span></div>
+      <div class="pile"><span id="hero-discard" class="pile-num">0</span><span class="pile-label">discard</span></div>
+    </div>
+    <button id="end-turn" type="button">End Turn &#9654;</button>
+  </section>
+
+  <section id="hand" aria-label="Your hand"></section>
+  <p id="hint">Click a card or press 1&ndash;5 to play it &middot; Enter / Space ends your turn</p>
+
+  <!-- Title / win / loss overlay -->
+  <div id="overlay">
+    <div id="overlay-card">
+      <div id="overlay-suits" aria-hidden="true">&#9650; &#9670; &#9679; &#9733; &#11042; &#10022;</div>
+      <h1 id="overlay-title">Emberfall Duels</h1>
+      <p id="overlay-text">
+        Duel the Ash Warden across the ember table. Both of you start at
+        30 HP with a 24-card deck. Spend energy on attacks, shields, healing,
+        poison and combos &mdash; and bring the Warden down before it brings
+        you down.
+      </p>
+      <div id="overlay-legend"></div>
+      <button id="overlay-button" type="button">Begin the Duel</button>
+      <p id="overlay-keys">Mouse: click cards &middot; Keyboard: 1&ndash;5 play a card, Enter / Space ends turn</p>
+    </div>
+  </div>
+
+</main>
+<script src="cards.js"></script>
+<script src="engine.js"></script>
+<script src="ui.js"></script>
+</body>
+</html>
